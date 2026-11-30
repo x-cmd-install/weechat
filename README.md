@@ -14,14 +14,14 @@ x install weechat
 
 ## Code insight
 
-Total: **493,240** lines of code across **826** files in the top 5 languages.
+Total: **493,370** lines of code across **826** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 232,804 | 35,296 | 39,687 | 269 |
+| C | 232,854 | 35,327 | 39,692 | 269 |
 | AsciiDoc | 153,166 | 4,022 | 49,032 | 112 |
-| Cpp | 82,974 | 18,535 | 17,692 | 164 |
-| CHeader | 14,811 | 2,236 | 2,575 | 275 |
+| Cpp | 83,053 | 18,545 | 17,703 | 164 |
+| CHeader | 14,812 | 2,236 | 2,575 | 275 |
 | Python | 3,908 | 171 | 438 | 6 |
 
 ## OpenSSF Scorecard
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.10.5` (2026-11-26)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-11-29
 
 ## Popularity
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 93 · **Merged PRs**: 403 · **Open PRs**: 29 · **Closed issues**: 1285 · **Open issues**: 343 · **Commits**: 14820
+- **Releases**: 93 · **Merged PRs**: 403 · **Open PRs**: 29 · **Closed issues**: 1286 · **Open issues**: 342 · **Commits**: 14821
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 4 | 1 | 1 | 2 | 1 | 329 |
-| last60d | 2026-09-30 | 4 | 1 | 1 | 5 | 2 | 608 |
-| 90d | 2026-08-31 | 5 | 3 | 1 | 7 | 3 | 755 |
-| last180d | 2026-06-02 | 10 | 9 | 1 | 10 | 7 | 1022 |
-| 360d | 2025-12-04 | 13 | 16 | 2 | 18 | 16 | 1223 |
-| last720d | 2024-12-09 | 25 | 29 | 2 | 48 | 27 | 1618 |
+| 30d | 2026-10-31 | 4 | 1 | 1 | 2 | 1 | 331 |
+| last60d | 2026-10-01 | 4 | 1 | 1 | 5 | 2 | 610 |
+| 90d | 2026-09-01 | 5 | 3 | 1 | 7 | 3 | 757 |
+| last180d | 2026-06-03 | 10 | 9 | 1 | 10 | 7 | 1024 |
+| 360d | 2025-12-05 | 13 | 16 | 2 | 18 | 16 | 1225 |
+| last720d | 2024-12-10 | 25 | 29 | 2 | 48 | 27 | 1619 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for weechat lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T09:14:35Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T11:02:07Z._
