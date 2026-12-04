@@ -2,15 +2,15 @@ about:
   description: "The extensible chat client."
   license: GPL-3.0
   homepage: https://weechat.org
-  head: 5282ef1
+  head: a05cff3
   archived: false
   latestVersion: "v4.10.5"
   latestRelease: "v4.10.5"
   latestPrerelease: ""
-  collectedAt: 2026-12-02T22:55:19Z
+  collectedAt: 2026-12-04T01:38:10Z
 timeline:
   created: 2014-03-03
-  lastCommit: 2026-12-02
+  lastCommit: 2026-12-03
   lastVersion: 2026-11-26
   lastRelease: 2026-11-26
   lastPrerelease: 
@@ -23,90 +23,90 @@ popularity:
   pullRequest: 739
   issue: 1630
 language:
-  C: 10992763
-  C++: 4169123
+  C: 11000399
+  C++: 4193871
   Python: 264569
   CMake: 81054
   Shell: 28256
   PHP: 16313
-totalBytes: 15552078
+totalBytes: 15584462
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 3
     mergedPR: 1
     openPR: 1
     closedIssue: 2
     openIssue: 3
-    commit: 339
+    commit: 341
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 4
     mergedPR: 1
     openPR: 1
-    closedIssue: 5
+    closedIssue: 4
     openIssue: 4
-    commit: 618
+    commit: 620
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 5
-    mergedPR: 3
+    mergedPR: 2
     openPR: 1
     closedIssue: 7
     openIssue: 5
-    commit: 765
+    commit: 767
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 10
-    mergedPR: 8
+    mergedPR: 7
     openPR: 1
     closedIssue: 10
     openIssue: 9
-    commit: 1032
+    commit: 1034
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 13
     mergedPR: 16
     openPR: 2
     closedIssue: 18
     openIssue: 18
-    commit: 1233
+    commit: 1235
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 25
     mergedPR: 29
     openPR: 2
     closedIssue: 48
     openIssue: 29
-    commit: 1627
+    commit: 1628
 total:
   release: 93
   mergedPR: 403
   openPR: 29
   closedIssue: 1286
   openIssue: 344
-  commit: 14829
+  commit: 14831
 ---
 path: /home/runner/.x-repo/github.com/weechat/weechat
-collectedAt: 2026-12-02T22:56:22Z
+collectedAt: 2026-12-04T01:39:18Z
 loc:
   C:
-    code: 239043
-    comments: 36794
-    blanks: 40781
+    code: 239180
+    comments: 36846
+    blanks: 40811
     files: 282
   AsciiDoc:
-    code: 153175
-    comments: 4021
-    blanks: 49028
+    code: 153420
+    comments: 4039
+    blanks: 49071
     files: 112
   Cpp:
-    code: 83250
-    comments: 18575
-    blanks: 17729
+    code: 83731
+    comments: 18653
+    blanks: 17807
     files: 164
   CHeader:
-    code: 15527
+    code: 15532
     comments: 3174
     blanks: 2875
     files: 291
@@ -121,7 +121,7 @@ loc:
     blanks: 359
     files: 49
   Yaml:
-    code: 1901
+    code: 1902
     comments: 54
     blanks: 29
     files: 2
@@ -162,7 +162,7 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 7568
+    comments: 7572
     blanks: 2129
     files: 9
   Text:
@@ -171,9 +171,9 @@ loc:
     blanks: 193
     files: 3
 total:
-  code: 500606
-  comments: 71465
-  blanks: 113842
+  code: 501475
+  comments: 71617
+  blanks: 113993
   files: 941
 ---
 date: "2026-11-30"
