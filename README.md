@@ -14,14 +14,14 @@ x install weechat
 
 ## Code insight
 
-Total: **507,962** lines of code across **860** files in the top 5 languages.
+Total: **517,374** lines of code across **887** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 239,337 | 36,916 | 40,851 | 282 |
-| AsciiDoc | 153,584 | 4,077 | 49,099 | 112 |
-| Cpp | 89,972 | 19,576 | 18,738 | 169 |
-| CHeader | 15,535 | 3,174 | 2,875 | 291 |
+| C | 239,437 | 36,965 | 40,858 | 282 |
+| AsciiDoc | 153,704 | 4,138 | 49,099 | 112 |
+| Cpp | 99,123 | 21,207 | 20,407 | 196 |
+| CHeader | 15,537 | 3,174 | 2,875 | 291 |
 | Python | 3,908 | 171 | 438 | 6 |
 
 ## OpenSSF Scorecard
@@ -30,9 +30,9 @@ Overall score: **6.5 / 10**
 
 Lowest-scoring checks:
 
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Dangerous-Workflow** (-1/10) — no workflows found
+- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
 - **Token-Permissions** (-1/10) — No tokens found
+- **Dangerous-Workflow** (-1/10) — no workflows found
 
 ## Source
 
@@ -47,22 +47,41 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,424 · **Forks**: 368 · **Open issues**: 1,630 · **Contributors**: 176
+- **Stars**: 3,425 · **Forks**: 368 · **Open issues**: 1,630 · **Contributors**: 176
 
 ## Totals (cumulative)
 
-- **Releases**: 93 · **Merged PRs**: 403 · **Open PRs**: 29 · **Closed issues**: 1286 · **Open issues**: 344 · **Commits**: 14868
+- **Releases**: 93 · **Merged PRs**: 403 · **Open PRs**: 29 · **Closed issues**: 1286 · **Open issues**: 344 · **Commits**: 14923
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 3 | 0 | 1 | 2 | 3 | 223 |
-| last60d | 2026-10-07 | 4 | 1 | 1 | 4 | 4 | 567 |
-| 90d | 2026-09-07 | 4 | 2 | 1 | 7 | 5 | 786 |
-| last180d | 2026-06-09 | 9 | 5 | 1 | 10 | 9 | 1057 |
-| 360d | 2025-12-11 | 13 | 16 | 2 | 18 | 18 | 1270 |
-| last720d | 2024-12-16 | 24 | 29 | 2 | 48 | 29 | 1663 |
+| 30d | 2026-11-07 | 3 | 0 | 0 | 2 | 3 | 278 |
+| last60d | 2026-10-08 | 4 | 1 | 1 | 4 | 4 | 622 |
+| 90d | 2026-09-08 | 4 | 2 | 1 | 6 | 5 | 841 |
+| last180d | 2026-06-10 | 9 | 5 | 1 | 10 | 9 | 1112 |
+| 360d | 2025-12-12 | 13 | 16 | 2 | 18 | 18 | 1325 |
+| last720d | 2024-12-17 | 24 | 29 | 2 | 48 | 29 | 1717 |
+
+## Distribution status
+
+Reported by **274** distros on [repology.org](https://repology.org/project/weechat). **79** are ✅ on the latest upstream release, **156** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `4.10.5` | ✅ latest |
+| Debian 14 | `4.10.5` | ✅ latest |
+| Debian 13 | `4.6.3` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `4.8.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `4.1.1` | ⚠️ outdated |
+| Arch | `4.10.5` | ✅ latest |
+| Homebrew | `4.10.5` | ✅ latest |
+| Fedora rawhide | `4.10.5` | ✅ latest |
+| Nix unstable | `4.10.5` | ✅ latest |
+| Void | `4.10.5` | ✅ latest |
+| Alpine edge | `4.10.5` | ✅ latest |
+| openSUSE Tumbleweed | `4.10.4` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +92,4 @@ Install metadata for weechat lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:57:24Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T09:23:07Z._
