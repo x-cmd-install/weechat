@@ -1,3 +1,105 @@
+- repo: cygwin
+  srcname: weechat
+  binname: weechat-perl
+  visiblename: weechat-perl
+  version: 4.10.4
+  origversion: 4.10.4-1
+  status: outdated
+  summary: Fast, light and extensible chat client
+  maintainers:
+    - sebastien.helleu@cygwin
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - Net
+- repo: cygwin
+  srcname: weechat
+  binname: weechat-php
+  visiblename: weechat-php
+  version: 4.10.4
+  origversion: 4.10.4-1
+  status: outdated
+  summary: Fast, light and extensible chat client
+  maintainers:
+    - sebastien.helleu@cygwin
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - Net
+- repo: openbsd
+  srcname: net/weechat
+  binname: weechat-ruby
+  visiblename: net/weechat
+  version: 4.10.5
+  origversion: null
+  status: newest
+  summary: Ruby bindings for weechat
+  maintainers:
+    - rsadowski@openbsd.org
+  categories:
+    - net
+- repo: openbsd
+  srcname: net/weechat
+  binname: weechat-tcl
+  visiblename: net/weechat
+  version: 4.10.5
+  origversion: null
+  status: newest
+  summary: Tcl bindings for weechat
+  maintainers:
+    - rsadowski@openbsd.org
+  categories:
+    - net
+- repo: openindiana
+  subrepo: hipster
+  srcname: weechat
+  binname: network/chat/weechat
+  visiblename: weechat
+  version: 4.9.0
+  origversion: null
+  status: legacy
+  summary: WeeChat - portable, fast, light and extensible IRC client
+  categories:
+    - Applications/Internet
+- repo: cygwin
+  srcname: weechat
+  binname: weechat-python
+  visiblename: weechat-python
+  version: 4.10.4
+  origversion: 4.10.4-1
+  status: outdated
+  summary: Fast, light and extensible chat client
+  maintainers:
+    - sebastien.helleu@cygwin
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - Net
+- repo: openindiana
+  subrepo: hipster
+  srcname: weechat
+  binname: network/chat/weechat
+  visiblename: weechat
+  version: 4.9.2
+  origversion: null
+  status: legacy
+  summary: WeeChat - portable, fast, light and extensible IRC client
+  categories:
+    - Applications/Internet
+- repo: cygwin
+  srcname: weechat
+  binname: weechat-ruby
+  visiblename: weechat-ruby
+  version: 4.10.4
+  origversion: 4.10.4-1
+  status: outdated
+  summary: Fast, light and extensible chat client
+  maintainers:
+    - sebastien.helleu@cygwin
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - Net
 - repo: adelie_current
   subrepo: user
   srcname: weechat
@@ -24,17 +126,6 @@
     - sheila@vulpine.house
   licenses:
     - GPL-3.0+
-- repo: chimera
-  subrepo: main
-  srcname: weechat
-  binname: weechat-perl
-  visiblename: weechat-perl
-  version: 4.10.1
-  origversion: 4.10.1-r1
-  status: outdated
-  summary: Extensible chat client (Perl plugin)
-  licenses:
-    - GPL-3.0-or-later
 - repo: adelie_current
   subrepo: user
   srcname: weechat
@@ -152,10 +243,191 @@
     - sheila@vulpine.house
   licenses:
     - GPL-3.0+
+- repo: artix
+  subrepo: world
+  srcname: weechat
+  binname: weechat
+  visiblename: weechat
+  version: 4.10.5
+  origversion: 4.10.5-1
+  status: newest
+  summary: Fast, light and extensible IRC client (curses UI)
+  licenses:
+    - GPL-3.0-only
+- repo: alpine_3_21
+  subrepo: community
+  srcname: weechat
+  binname: weechat
+  visiblename: weechat
+  version: 4.4.4
+  origversion: 4.4.4-r0
+  status: outdated
+  summary: Fast, light, extensible ncurses-based chat client
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_21
+  subrepo: community
+  srcname: weechat
+  binname: weechat-dev
+  visiblename: weechat-dev
+  version: 4.4.4
+  origversion: 4.4.4-r0
+  status: outdated
+  summary: Fast, light, extensible ncurses-based chat client (development files)
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
 - repo: cygwin
   srcname: weechat
-  binname: weechat-ruby
-  visiblename: weechat-ruby
+  binname: weechat-debuginfo
+  visiblename: weechat-debuginfo
+  version: 4.10.4
+  origversion: 4.10.4-1
+  status: outdated
+  summary: Fast, light and extensible chat client
+  maintainers:
+    - sebastien.helleu@cygwin
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - Debug
+- repo: alpine_3_21
+  subrepo: community
+  srcname: weechat
+  binname: weechat-doc
+  visiblename: weechat-doc
+  version: 4.4.4
+  origversion: 4.4.4-r0
+  status: outdated
+  summary: Fast, light, extensible ncurses-based chat client (documentation)
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_21
+  subrepo: community
+  srcname: weechat
+  binname: weechat-lang
+  visiblename: weechat-lang
+  version: 4.4.4
+  origversion: 4.4.4-r0
+  status: outdated
+  summary: Languages for package weechat
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_21
+  subrepo: community
+  srcname: weechat
+  binname: weechat-lua
+  visiblename: weechat-lua
+  version: 4.4.4
+  origversion: 4.4.4-r0
+  status: outdated
+  summary: WeeChat lua plugin
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_21
+  subrepo: community
+  srcname: weechat
+  binname: weechat-perl
+  visiblename: weechat-perl
+  version: 4.4.4
+  origversion: 4.4.4-r0
+  status: outdated
+  summary: WeeChat perl plugin
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_21
+  subrepo: community
+  srcname: weechat
+  binname: weechat-python
+  visiblename: weechat-python
+  version: 4.4.4
+  origversion: 4.4.4-r0
+  status: outdated
+  summary: WeeChat python plugin
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_21
+  subrepo: community
+  srcname: weechat
+  binname: weechat-spell
+  visiblename: weechat-spell
+  version: 4.4.4
+  origversion: 4.4.4-r0
+  status: outdated
+  summary: WeeChat spell plugin
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: weechat
+  binname: weechat
+  visiblename: weechat
+  version: 4.6.3
+  origversion: 4.6.3-r0
+  status: outdated
+  summary: Fast, light, extensible ncurses-based chat client
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: weechat
+  binname: weechat-dev
+  visiblename: weechat-dev
+  version: 4.6.3
+  origversion: 4.6.3-r0
+  status: outdated
+  summary: Fast, light, extensible ncurses-based chat client (development files)
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: weechat
+  binname: weechat-doc
+  visiblename: weechat-doc
+  version: 4.6.3
+  origversion: 4.6.3-r0
+  status: outdated
+  summary: Fast, light, extensible ncurses-based chat client (documentation)
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: weechat
+  binname: weechat-lang
+  visiblename: weechat-lang
+  version: 4.6.3
+  origversion: 4.6.3-r0
+  status: outdated
+  summary: Languages for package weechat
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: cygwin
+  srcname: weechat
+  binname: weechat-devel
+  visiblename: weechat-devel
   version: 4.10.4
   origversion: 4.10.4-1
   status: outdated
@@ -166,7 +438,227 @@
     - GPL-3.0-or-later
   categories:
     - Net
-- repo: alpine_edge
+- repo: alpine_3_22
+  subrepo: community
+  srcname: weechat
+  binname: weechat-lua
+  visiblename: weechat-lua
+  version: 4.6.3
+  origversion: 4.6.3-r0
+  status: outdated
+  summary: WeeChat lua plugin
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: weechat
+  binname: weechat-perl
+  visiblename: weechat-perl
+  version: 4.6.3
+  origversion: 4.6.3-r0
+  status: outdated
+  summary: WeeChat perl plugin
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: weechat
+  binname: weechat-python
+  visiblename: weechat-python
+  version: 4.6.3
+  origversion: 4.6.3-r0
+  status: outdated
+  summary: WeeChat python plugin
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: weechat
+  binname: weechat-spell
+  visiblename: weechat-spell
+  version: 4.6.3
+  origversion: 4.6.3-r0
+  status: outdated
+  summary: WeeChat spell plugin
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: weechat
+  binname: weechat
+  visiblename: weechat
+  version: 4.8.1
+  origversion: 4.8.1-r0
+  status: outdated
+  summary: Fast, light, extensible ncurses-based chat client
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: weechat
+  binname: weechat-dev
+  visiblename: weechat-dev
+  version: 4.8.1
+  origversion: 4.8.1-r0
+  status: outdated
+  summary: Fast, light, extensible ncurses-based chat client (development files)
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: chimera
+  subrepo: main
+  srcname: weechat
+  binname: weechat-locale
+  visiblename: weechat-locale
+  version: 4.10.1
+  origversion: 4.10.1-r1
+  status: outdated
+  summary: Extensible chat client (locale data)
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: weechat
+  binname: weechat-doc
+  visiblename: weechat-doc
+  version: 4.8.1
+  origversion: 4.8.1-r0
+  status: outdated
+  summary: Fast, light, extensible ncurses-based chat client (documentation)
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: weechat
+  binname: weechat-lang
+  visiblename: weechat-lang
+  version: 4.8.1
+  origversion: 4.8.1-r0
+  status: outdated
+  summary: Languages for package weechat
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: weechat
+  binname: weechat-lua
+  visiblename: weechat-lua
+  version: 4.8.1
+  origversion: 4.8.1-r0
+  status: outdated
+  summary: WeeChat lua plugin
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: weechat
+  binname: weechat-perl
+  visiblename: weechat-perl
+  version: 4.8.1
+  origversion: 4.8.1-r0
+  status: outdated
+  summary: WeeChat perl plugin
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: cygwin
+  srcname: weechat
+  binname: weechat-doc
+  visiblename: weechat-doc
+  version: 4.10.4
+  origversion: 4.10.4-1
+  status: outdated
+  summary: Fast, light and extensible chat client
+  maintainers:
+    - sebastien.helleu@cygwin
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - Net
+- repo: alpine_3_23
+  subrepo: community
+  srcname: weechat
+  binname: weechat-python
+  visiblename: weechat-python
+  version: 4.8.1
+  origversion: 4.8.1-r0
+  status: outdated
+  summary: WeeChat python plugin
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: weechat
+  binname: weechat-spell
+  visiblename: weechat-spell
+  version: 4.8.1
+  origversion: 4.8.1-r0
+  status: outdated
+  summary: WeeChat spell plugin
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: weechat
+  binname: weechat
+  visiblename: weechat
+  version: 4.10.5
+  origversion: 4.10.5-r0
+  status: newest
+  summary: Fast, light, extensible ncurses-based chat client
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: weechat
+  binname: weechat-dev
+  visiblename: weechat-dev
+  version: 4.10.5
+  origversion: 4.10.5-r0
+  status: newest
+  summary: Fast, light, extensible ncurses-based chat client (development files)
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: weechat
+  binname: weechat-doc
+  visiblename: weechat-doc
+  version: 4.10.5
+  origversion: 4.10.5-r0
+  status: newest
+  summary: Fast, light, extensible ncurses-based chat client (documentation)
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_24
   subrepo: community
   srcname: weechat
   binname: weechat-lang
@@ -175,6 +667,58 @@
   origversion: 4.10.5-r0
   status: newest
   summary: Languages for package weechat
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: weechat
+  binname: weechat-lua
+  visiblename: weechat-lua
+  version: 4.10.5
+  origversion: 4.10.5-r0
+  status: newest
+  summary: WeeChat lua plugin
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: weechat
+  binname: weechat-perl
+  visiblename: weechat-perl
+  version: 4.10.5
+  origversion: 4.10.5-r0
+  status: newest
+  summary: WeeChat perl plugin
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: weechat
+  binname: weechat-python
+  visiblename: weechat-python
+  version: 4.10.5
+  origversion: 4.10.5-r0
+  status: newest
+  summary: WeeChat python plugin
+  maintainers:
+    - julien.voisin@dustri.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: weechat
+  binname: weechat-spell
+  visiblename: weechat-spell
+  version: 4.10.5
+  origversion: 4.10.5-r0
+  status: newest
+  summary: WeeChat spell plugin
   maintainers:
     - julien.voisin@dustri.org
   licenses:
@@ -193,466 +737,117 @@
     - GPL-3.0-or-later
   categories:
     - Net
-- repo: alpine_3_21
+- repo: alpine_3_25
   subrepo: community
   srcname: weechat
   binname: weechat
   visiblename: weechat
-  version: 4.4.4
-  origversion: 4.4.4-r0
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5-r0
+  status: newest
   summary: Fast, light, extensible ncurses-based chat client
   maintainers:
     - julien.voisin@dustri.org
   licenses:
     - GPL-3.0-or-later
-- repo: alpine_3_21
+- repo: alpine_3_25
   subrepo: community
   srcname: weechat
   binname: weechat-dev
   visiblename: weechat-dev
-  version: 4.4.4
-  origversion: 4.4.4-r0
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5-r0
+  status: newest
   summary: Fast, light, extensible ncurses-based chat client (development files)
   maintainers:
     - julien.voisin@dustri.org
   licenses:
     - GPL-3.0-or-later
-- repo: alpine_3_21
+- repo: alpine_3_25
   subrepo: community
   srcname: weechat
   binname: weechat-doc
   visiblename: weechat-doc
-  version: 4.4.4
-  origversion: 4.4.4-r0
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5-r0
+  status: newest
   summary: Fast, light, extensible ncurses-based chat client (documentation)
   maintainers:
     - julien.voisin@dustri.org
   licenses:
     - GPL-3.0-or-later
-- repo: alpine_3_21
+- repo: alpine_3_25
   subrepo: community
   srcname: weechat
   binname: weechat-lang
   visiblename: weechat-lang
-  version: 4.4.4
-  origversion: 4.4.4-r0
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5-r0
+  status: newest
   summary: Languages for package weechat
   maintainers:
     - julien.voisin@dustri.org
   licenses:
     - GPL-3.0-or-later
-- repo: alpine_3_21
+- repo: alpine_3_25
   subrepo: community
   srcname: weechat
   binname: weechat-lua
   visiblename: weechat-lua
-  version: 4.4.4
-  origversion: 4.4.4-r0
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5-r0
+  status: newest
   summary: WeeChat lua plugin
   maintainers:
     - julien.voisin@dustri.org
   licenses:
     - GPL-3.0-or-later
-- repo: cygwin
-  srcname: weechat
+- repo: openbsd
+  srcname: net/weechat
   binname: weechat-lua
-  visiblename: weechat-lua
-  version: 4.10.4
-  origversion: 4.10.4-1
-  status: outdated
-  summary: Fast, light and extensible chat client
-  maintainers:
-    - sebastien.helleu@cygwin
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - Net
-- repo: alpine_3_21
-  subrepo: community
-  srcname: weechat
-  binname: weechat-perl
-  visiblename: weechat-perl
-  version: 4.4.4
-  origversion: 4.4.4-r0
-  status: outdated
-  summary: WeeChat perl plugin
-  maintainers:
-    - julien.voisin@dustri.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_21
-  subrepo: community
-  srcname: weechat
-  binname: weechat-python
-  visiblename: weechat-python
-  version: 4.4.4
-  origversion: 4.4.4-r0
-  status: outdated
-  summary: WeeChat python plugin
-  maintainers:
-    - julien.voisin@dustri.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_21
-  subrepo: community
-  srcname: weechat
-  binname: weechat-spell
-  visiblename: weechat-spell
-  version: 4.4.4
-  origversion: 4.4.4-r0
-  status: outdated
-  summary: WeeChat spell plugin
-  maintainers:
-    - julien.voisin@dustri.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: weechat
-  binname: weechat
-  visiblename: weechat
-  version: 4.6.3
-  origversion: 4.6.3-r0
-  status: outdated
-  summary: Fast, light, extensible ncurses-based chat client
-  maintainers:
-    - julien.voisin@dustri.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: weechat
-  binname: weechat-dev
-  visiblename: weechat-dev
-  version: 4.6.3
-  origversion: 4.6.3-r0
-  status: outdated
-  summary: Fast, light, extensible ncurses-based chat client (development files)
-  maintainers:
-    - julien.voisin@dustri.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: weechat
-  binname: weechat-doc
-  visiblename: weechat-doc
-  version: 4.6.3
-  origversion: 4.6.3-r0
-  status: outdated
-  summary: Fast, light, extensible ncurses-based chat client (documentation)
-  maintainers:
-    - julien.voisin@dustri.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: weechat
-  binname: weechat-lang
-  visiblename: weechat-lang
-  version: 4.6.3
-  origversion: 4.6.3-r0
-  status: outdated
-  summary: Languages for package weechat
-  maintainers:
-    - julien.voisin@dustri.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: weechat
-  binname: weechat-lua
-  visiblename: weechat-lua
-  version: 4.6.3
-  origversion: 4.6.3-r0
-  status: outdated
-  summary: WeeChat lua plugin
-  maintainers:
-    - julien.voisin@dustri.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: weechat
-  binname: weechat-perl
-  visiblename: weechat-perl
-  version: 4.6.3
-  origversion: 4.6.3-r0
-  status: outdated
-  summary: WeeChat perl plugin
-  maintainers:
-    - julien.voisin@dustri.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: weechat
-  binname: weechat-python
-  visiblename: weechat-python
-  version: 4.6.3
-  origversion: 4.6.3-r0
-  status: outdated
-  summary: WeeChat python plugin
-  maintainers:
-    - julien.voisin@dustri.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: cygwin
-  srcname: weechat
-  binname: weechat-perl
-  visiblename: weechat-perl
-  version: 4.10.4
-  origversion: 4.10.4-1
-  status: outdated
-  summary: Fast, light and extensible chat client
-  maintainers:
-    - sebastien.helleu@cygwin
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - Net
-- repo: alpine_3_22
-  subrepo: community
-  srcname: weechat
-  binname: weechat-spell
-  visiblename: weechat-spell
-  version: 4.6.3
-  origversion: 4.6.3-r0
-  status: outdated
-  summary: WeeChat spell plugin
-  maintainers:
-    - julien.voisin@dustri.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: weechat
-  binname: weechat
-  visiblename: weechat
-  version: 4.8.1
-  origversion: 4.8.1-r0
-  status: outdated
-  summary: Fast, light, extensible ncurses-based chat client
-  maintainers:
-    - julien.voisin@dustri.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: weechat
-  binname: weechat-dev
-  visiblename: weechat-dev
-  version: 4.8.1
-  origversion: 4.8.1-r0
-  status: outdated
-  summary: Fast, light, extensible ncurses-based chat client (development files)
-  maintainers:
-    - julien.voisin@dustri.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: weechat
-  binname: weechat-doc
-  visiblename: weechat-doc
-  version: 4.8.1
-  origversion: 4.8.1-r0
-  status: outdated
-  summary: Fast, light, extensible ncurses-based chat client (documentation)
-  maintainers:
-    - julien.voisin@dustri.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: weechat
-  binname: weechat-lang
-  visiblename: weechat-lang
-  version: 4.8.1
-  origversion: 4.8.1-r0
-  status: outdated
-  summary: Languages for package weechat
-  maintainers:
-    - julien.voisin@dustri.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: weechat
-  binname: weechat-lua
-  visiblename: weechat-lua
-  version: 4.8.1
-  origversion: 4.8.1-r0
-  status: outdated
-  summary: WeeChat lua plugin
-  maintainers:
-    - julien.voisin@dustri.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: weechat
-  binname: weechat-perl
-  visiblename: weechat-perl
-  version: 4.8.1
-  origversion: 4.8.1-r0
-  status: outdated
-  summary: WeeChat perl plugin
-  maintainers:
-    - julien.voisin@dustri.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: weechat
-  binname: weechat-python
-  visiblename: weechat-python
-  version: 4.8.1
-  origversion: 4.8.1-r0
-  status: outdated
-  summary: WeeChat python plugin
-  maintainers:
-    - julien.voisin@dustri.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: weechat
-  binname: weechat-spell
-  visiblename: weechat-spell
-  version: 4.8.1
-  origversion: 4.8.1-r0
-  status: outdated
-  summary: WeeChat spell plugin
-  maintainers:
-    - julien.voisin@dustri.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: weechat
-  binname: weechat
-  visiblename: weechat
-  version: 4.10.2
-  origversion: 4.10.2-r0
-  status: outdated
-  summary: Fast, light, extensible ncurses-based chat client
-  maintainers:
-    - julien.voisin@dustri.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: cygwin
-  srcname: weechat
-  binname: weechat-php
-  visiblename: weechat-php
-  version: 4.10.4
-  origversion: 4.10.4-1
-  status: outdated
-  summary: Fast, light and extensible chat client
-  maintainers:
-    - sebastien.helleu@cygwin
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - Net
-- repo: alpine_3_24
-  subrepo: community
-  srcname: weechat
-  binname: weechat-dev
-  visiblename: weechat-dev
-  version: 4.10.2
-  origversion: 4.10.2-r0
-  status: outdated
-  summary: Fast, light, extensible ncurses-based chat client (development files)
-  maintainers:
-    - julien.voisin@dustri.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: weechat
-  binname: weechat-doc
-  visiblename: weechat-doc
-  version: 4.10.2
-  origversion: 4.10.2-r0
-  status: outdated
-  summary: Fast, light, extensible ncurses-based chat client (documentation)
-  maintainers:
-    - julien.voisin@dustri.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: weechat
-  binname: weechat-lang
-  visiblename: weechat-lang
-  version: 4.10.2
-  origversion: 4.10.2-r0
-  status: outdated
-  summary: Languages for package weechat
-  maintainers:
-    - julien.voisin@dustri.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: weechat
-  binname: weechat-lua
-  visiblename: weechat-lua
-  version: 4.10.2
-  origversion: 4.10.2-r0
-  status: outdated
-  summary: WeeChat lua plugin
-  maintainers:
-    - julien.voisin@dustri.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: homebrew
-  srcname: weechat
-  visiblename: weechat
-  version: HEAD
+  visiblename: net/weechat
+  version: 4.10.5
   origversion: null
-  status: rolling
-  summary: Extensible IRC client
-- repo: alpine_3_24
+  status: newest
+  summary: Lua bindings for weechat
+  maintainers:
+    - rsadowski@openbsd.org
+  categories:
+    - net
+- repo: alpine_3_25
   subrepo: community
   srcname: weechat
   binname: weechat-perl
   visiblename: weechat-perl
-  version: 4.10.2
-  origversion: 4.10.2-r0
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5-r0
+  status: newest
   summary: WeeChat perl plugin
   maintainers:
     - julien.voisin@dustri.org
   licenses:
     - GPL-3.0-or-later
-- repo: alpine_3_24
+- repo: alpine_3_25
   subrepo: community
   srcname: weechat
   binname: weechat-python
   visiblename: weechat-python
-  version: 4.10.2
-  origversion: 4.10.2-r0
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5-r0
+  status: newest
   summary: WeeChat python plugin
   maintainers:
     - julien.voisin@dustri.org
   licenses:
     - GPL-3.0-or-later
-- repo: alpine_3_24
+- repo: alpine_3_25
   subrepo: community
   srcname: weechat
   binname: weechat-spell
   visiblename: weechat-spell
-  version: 4.10.2
-  origversion: 4.10.2-r0
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5-r0
+  status: newest
   summary: WeeChat spell plugin
   maintainers:
     - julien.voisin@dustri.org
@@ -684,6 +879,20 @@
     - julien.voisin@dustri.org
   licenses:
     - GPL-3.0-or-later
+- repo: cygwin
+  srcname: weechat
+  binname: weechat-lua
+  visiblename: weechat-lua
+  version: 4.10.4
+  origversion: 4.10.4-1
+  status: outdated
+  summary: Fast, light and extensible chat client
+  maintainers:
+    - sebastien.helleu@cygwin
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - Net
 - repo: alpine_edge
   subrepo: community
   srcname: weechat
@@ -697,20 +906,19 @@
     - julien.voisin@dustri.org
   licenses:
     - GPL-3.0-or-later
-- repo: cygwin
+- repo: alpine_edge
+  subrepo: community
   srcname: weechat
-  binname: weechat-python
-  visiblename: weechat-python
-  version: 4.10.4
-  origversion: 4.10.4-1
-  status: outdated
-  summary: Fast, light and extensible chat client
+  binname: weechat-lang
+  visiblename: weechat-lang
+  version: 4.10.5
+  origversion: 4.10.5-r0
+  status: newest
+  summary: Languages for package weechat
   maintainers:
-    - sebastien.helleu@cygwin
+    - julien.voisin@dustri.org
   licenses:
     - GPL-3.0-or-later
-  categories:
-    - Net
 - repo: alpine_edge
   subrepo: community
   srcname: weechat
@@ -724,20 +932,6 @@
     - julien.voisin@dustri.org
   licenses:
     - GPL-3.0-or-later
-- repo: cygwin
-  srcname: weechat
-  binname: weechat
-  visiblename: weechat
-  version: 4.10.4
-  origversion: 4.10.4-1
-  status: outdated
-  summary: Fast, light and extensible chat client
-  maintainers:
-    - sebastien.helleu@cygwin
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - Net
 - repo: alpine_edge
   subrepo: community
   srcname: weechat
@@ -781,9 +975,9 @@
   srcname: app-web/weechat
   binname: weechat
   visiblename: weechat
-  version: 4.10.4
+  version: 4.10.5
   origversion: null
-  status: outdated
+  status: newest
   summary: A fast, light and extensible chat client
   maintainers:
     - fallback-mnt-aosc@repology
@@ -794,9 +988,9 @@
   srcname: weechat
   binname: weechat
   visiblename: weechat
-  version: 4.10.4
-  origversion: 4.10.4-1
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5-1
+  status: newest
   summary: Fast, light and extensible IRC client (curses UI)
   licenses:
     - GPL-3.0-only
@@ -812,17 +1006,6 @@
     - custodiatovar@aur
   licenses:
     - GPL-3.0-or-later
-- repo: artix
-  subrepo: world
-  srcname: weechat
-  binname: weechat
-  visiblename: weechat
-  version: 4.10.4
-  origversion: 4.10.4-1
-  status: outdated
-  summary: Fast, light and extensible IRC client (curses UI)
-  licenses:
-    - GPL-3.0-only
 - repo: chimera
   subrepo: main
   srcname: weechat
@@ -870,17 +1053,6 @@
 - repo: chimera
   subrepo: main
   srcname: weechat
-  binname: weechat-locale
-  visiblename: weechat-locale
-  version: 4.10.1
-  origversion: 4.10.1-r1
-  status: outdated
-  summary: Extensible chat client (locale data)
-  licenses:
-    - GPL-3.0-or-later
-- repo: chimera
-  subrepo: main
-  srcname: weechat
   binname: weechat-lua
   visiblename: weechat-lua
   version: 4.10.1
@@ -898,6 +1070,17 @@
   origversion: 4.10.1-r1
   status: outdated
   summary: Extensible chat client (manual pages)
+  licenses:
+    - GPL-3.0-or-later
+- repo: chimera
+  subrepo: main
+  srcname: weechat
+  binname: weechat-perl
+  visiblename: weechat-perl
+  version: 4.10.1
+  origversion: 4.10.1-r1
+  status: outdated
+  summary: Extensible chat client (Perl plugin)
   licenses:
     - GPL-3.0-or-later
 - repo: chimera
@@ -936,9 +1119,9 @@
 - repo: chromebrew
   srcname: weechat
   visiblename: weechat
-  version: 4.10.4
+  version: 4.10.5
   origversion: null
-  status: outdated
+  status: newest
   summary: WeeChat is a fast, light and extensible chat client.
   licenses:
     - GPL-3
@@ -964,36 +1147,8 @@
     - tbier@posteo.de
 - repo: cygwin
   srcname: weechat
-  binname: weechat-debuginfo
-  visiblename: weechat-debuginfo
-  version: 4.10.4
-  origversion: 4.10.4-1
-  status: outdated
-  summary: Fast, light and extensible chat client
-  maintainers:
-    - sebastien.helleu@cygwin
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - Debug
-- repo: cygwin
-  srcname: weechat
-  binname: weechat-devel
-  visiblename: weechat-devel
-  version: 4.10.4
-  origversion: 4.10.4-1
-  status: outdated
-  summary: Fast, light and extensible chat client
-  maintainers:
-    - sebastien.helleu@cygwin
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - Net
-- repo: cygwin
-  srcname: weechat
-  binname: weechat-doc
-  visiblename: weechat-doc
+  binname: weechat
+  visiblename: weechat
   version: 4.10.4
   origversion: 4.10.4-1
   status: outdated
@@ -1089,9 +1244,9 @@
     - weechat-doc
     - weechat-dev
   visiblename: weechat
-  version: 4.10.0
-  origversion: 4.10.0-1
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5-1
+  status: newest
   maintainers:
     - kolter@debian.org
   categories:
@@ -1115,9 +1270,9 @@
     - weechat-doc
     - weechat-dev
   visiblename: weechat
-  version: 4.10.0
-  origversion: 4.10.0-1
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5-1
+  status: newest
   maintainers:
     - kolter@debian.org
   categories:
@@ -1165,9 +1320,9 @@
     - weechat-doc
     - weechat-dev
   visiblename: weechat
-  version: 4.10.0
-  origversion: 4.10.0-1
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5-1
+  status: newest
   maintainers:
     - kolter@debian.org
   categories:
@@ -1181,9 +1336,9 @@
     - weechat-debuginfo
     - weechat-debugsource
   visiblename: weechat
-  version: 4.10.4
-  origversion: 4.10.4-1.el9
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5-1.el9
+  status: newest
   summary: Portable, fast, light and extensible IRC client
   licenses:
     - GPL-3.0-only
@@ -1198,9 +1353,9 @@
     - weechat-debuginfo
     - weechat-debugsource
   visiblename: weechat
-  version: 4.10.4
-  origversion: 4.10.4-1.el10_3
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5-1.el10_3
+  status: newest
   summary: Portable, fast, light and extensible IRC client
   licenses:
     - GPL-3.0-only
@@ -1230,23 +1385,6 @@
     - fallback-mnt-exherbo@repology
   categories:
     - net-irc
-- repo: fedora_39
-  subrepo: updates
-  srcname: weechat
-  binnames:
-    - weechat
-    - weechat-devel
-    - weechat-debuginfo
-    - weechat-debugsource
-  visiblename: weechat
-  version: 4.4.3
-  origversion: 4.4.3-1.fc39
-  status: outdated
-  summary: Portable, fast, light and extensible IRC client
-  licenses:
-    - GPL-3.0-only
-  categories:
-    - Applications/Communications
 - repo: fedora_40
   subrepo: updates
   srcname: weechat
@@ -1295,21 +1433,6 @@
   categories:
     - Applications/Communications
 - repo: fedora_42
-  subrepo: release
-  srcname: weechat
-  binnames:
-    - weechat
-    - weechat-devel
-  visiblename: weechat
-  version: 4.6.0
-  origversion: 4.6.0-1.fc42
-  status: legacy
-  summary: Portable, fast, light and extensible IRC client
-  licenses:
-    - GPL-3.0-only
-  categories:
-    - Applications/Communications
-- repo: fedora_42
   subrepo: updates
   srcname: weechat
   binnames:
@@ -1319,6 +1442,21 @@
   version: 4.9.0
   origversion: 4.9.0-1.fc42
   status: outdated
+  summary: Portable, fast, light and extensible IRC client
+  licenses:
+    - GPL-3.0-only
+  categories:
+    - Applications/Communications
+- repo: fedora_42
+  subrepo: release
+  srcname: weechat
+  binnames:
+    - weechat
+    - weechat-devel
+  visiblename: weechat
+  version: 4.6.0
+  origversion: 4.6.0-1.fc42
+  status: legacy
   summary: Portable, fast, light and extensible IRC client
   licenses:
     - GPL-3.0-only
@@ -1376,9 +1514,9 @@
     - weechat
     - weechat-devel
   visiblename: weechat
-  version: 4.10.4
-  origversion: 4.10.4-1.fc44
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5-1.fc44
+  status: newest
   summary: Portable, fast, light and extensible IRC client
   licenses:
     - GPL-3.0-only
@@ -1406,9 +1544,9 @@
     - weechat
     - weechat-devel
   visiblename: weechat
-  version: 4.10.4
-  origversion: 4.10.4-1.fc45
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5-1.fc45
+  status: newest
   summary: Portable, fast, light and extensible IRC client
   licenses:
     - GPL-3.0-only
@@ -1421,9 +1559,9 @@
     - weechat
     - weechat-devel
   visiblename: weechat
-  version: 4.10.4
-  origversion: 4.10.4-1.fc46
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5-1.fc46
+  status: newest
   summary: Portable, fast, light and extensible IRC client
   licenses:
     - GPL-3.0-only
@@ -1433,9 +1571,9 @@
   srcname: irc/weechat
   binname: weechat
   visiblename: irc/weechat
-  version: 4.10.4
-  origversion: 4.10.4_1
-  status: outdated
+  version: 4.10.5
+  origversion: null
+  status: newest
   summary: Lightweight and user friendly ncurses based IRC client
   maintainers:
     - brnrd@freebsd.org
@@ -1486,6 +1624,32 @@
     - GPL-3+
   categories:
     - net-irc
+- repo: mx_23
+  subrepo: main
+  srcname: weechat
+  binnames:
+    - weechat
+    - weechat-curses
+    - weechat-headless
+    - weechat-core
+    - weechat-plugins
+    - weechat-python
+    - weechat-perl
+    - weechat-ruby
+    - weechat-lua
+    - weechat-tcl
+    - weechat-guile
+    - weechat-php
+    - weechat-doc
+    - weechat-dev
+  visiblename: weechat
+  version: 4.9.0
+  origversion: 4.9.0-1~mx23+1
+  status: outdated
+  maintainers:
+    - kolter@debian.org
+  categories:
+    - net
 - repo: gentoo
   srcname: net-irc/weechat
   visiblename: net-irc/weechat
@@ -1520,9 +1684,9 @@
   srcname: weechat
   binname: weechat
   visiblename: weechat
-  version: 4.10.4
+  version: 4.10.5
   origversion: null
-  status: outdated
+  status: newest
   summary: Extensible chat client
 - repo: haikuports_master
   srcname: net-irc/weechat
@@ -1538,6 +1702,13 @@
   version: 4.10.5
   origversion: null
   status: newest
+  summary: Extensible IRC client
+- repo: homebrew
+  srcname: weechat
+  visiblename: weechat
+  version: HEAD
+  origversion: null
+  status: rolling
   summary: Extensible IRC client
 - repo: kali_rolling
   subrepo: main
@@ -1558,9 +1729,9 @@
     - weechat-doc
     - weechat-dev
   visiblename: weechat
-  version: 4.10.0
-  origversion: 4.10.0-1
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5-1
+  status: newest
   maintainers:
     - kolter@debian.org
   categories:
@@ -1610,17 +1781,6 @@
     - GPL-3+
   categories:
     - net-irc
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: weechat
-  binname: weechat
-  visiblename: weechat
-  version: 4.10.4
-  origversion: 4.10.4-1
-  status: outdated
-  summary: Fast, light and extensible IRC client (curses UI)
-  licenses:
-    - GPL-3.0-only
 - repo: liguros_develop
   srcname: net-irc/weechat
   visiblename: net-irc/weechat
@@ -1681,6 +1841,18 @@
     - GPL-3+
   categories:
     - net-irc
+- repo: openbsd
+  srcname: net/weechat
+  binname: weechat-python
+  visiblename: net/weechat
+  version: 4.10.5
+  origversion: null
+  status: newest
+  summary: Python bindings for weechat
+  maintainers:
+    - rsadowski@openbsd.org
+  categories:
+    - net
 - repo: liguros_develop
   srcname: net-irc/weechat
   visiblename: net-irc/weechat
@@ -1771,9 +1943,9 @@
     - weechat-aspell
     - weechat-devel
   visiblename: weechat
-  version: 4.10.0
-  origversion: 4.10.0-1.mga11
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5-1.mga11
+  status: newest
   summary: Portable, fast, light and extensible IRC client
   licenses:
     - GPLv3
@@ -1795,9 +1967,20 @@
   srcname: weechat
   binname: weechat
   visiblename: weechat
-  version: 4.10.4
-  origversion: 4.10.4-1
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5-1
+  status: newest
+  summary: Fast, light and extensible IRC client (curses UI)
+  licenses:
+    - GPL-3.0-only
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: weechat
+  binname: weechat
+  visiblename: weechat
+  version: 4.10.5
+  origversion: 4.10.5-1
+  status: newest
   summary: Fast, light and extensible IRC client (curses UI)
   licenses:
     - GPL-3.0-only
@@ -1824,32 +2007,6 @@
   status: outdated
   maintainers:
     - stevep@mxlinux.org
-  categories:
-    - net
-- repo: mx_23
-  subrepo: main
-  srcname: weechat
-  binnames:
-    - weechat
-    - weechat-curses
-    - weechat-headless
-    - weechat-core
-    - weechat-plugins
-    - weechat-python
-    - weechat-perl
-    - weechat-ruby
-    - weechat-lua
-    - weechat-tcl
-    - weechat-guile
-    - weechat-php
-    - weechat-doc
-    - weechat-dev
-  visiblename: weechat
-  version: 4.9.0
-  origversion: 4.9.0-1~mx23+1
-  status: outdated
-  maintainers:
-    - kolter@debian.org
   categories:
     - net
 - repo: mx_23_testing
@@ -1964,9 +2121,20 @@
 - repo: nix_stable_26_05
   srcname: weechat-unwrapped
   visiblename: weechat
-  version: 4.10.4
+  version: 4.10.5
   origversion: null
-  status: outdated
+  status: newest
+  summary: Fast, light and extensible chat client
+  maintainers:
+    - ashish.is@lostca.se
+  licenses:
+    - GPL-3.0
+- repo: nix_stable_26_11
+  srcname: weechat-unwrapped
+  visiblename: weechat
+  version: 4.10.5
+  origversion: null
+  status: newest
   summary: Fast, light and extensible chat client
   maintainers:
     - ashish.is@lostca.se
@@ -1975,9 +2143,9 @@
 - repo: nix_unstable
   srcname: weechat-unwrapped
   visiblename: weechat
-  version: 4.10.4
+  version: 4.10.5
   origversion: null
-  status: outdated
+  status: newest
   summary: Fast, light and extensible chat client
   maintainers:
     - ashish.is@lostca.se
@@ -1987,9 +2155,9 @@
   srcname: net/weechat
   binname: weechat
   visiblename: net/weechat
-  version: 4.10.4
+  version: 4.10.5
   origversion: null
-  status: outdated
+  status: newest
   summary: fast, light and extensible chat client
   maintainers:
     - rsadowski@openbsd.org
@@ -1999,84 +2167,14 @@
   srcname: net/weechat
   binname: weechat
   visiblename: net/weechat
-  version: 4.10.4
+  version: 4.10.5
   origversion: null
-  status: outdated
+  status: newest
   summary: fast, light and extensible chat client
   maintainers:
     - rsadowski@openbsd.org
   categories:
     - net
-- repo: openbsd
-  srcname: net/weechat
-  binname: weechat-lua
-  visiblename: net/weechat
-  version: 4.10.4
-  origversion: null
-  status: outdated
-  summary: Lua bindings for weechat
-  maintainers:
-    - rsadowski@openbsd.org
-  categories:
-    - net
-- repo: openbsd
-  srcname: net/weechat
-  binname: weechat-python
-  visiblename: net/weechat
-  version: 4.10.4
-  origversion: null
-  status: outdated
-  summary: Python bindings for weechat
-  maintainers:
-    - rsadowski@openbsd.org
-  categories:
-    - net
-- repo: openbsd
-  srcname: net/weechat
-  binname: weechat-ruby
-  visiblename: net/weechat
-  version: 4.10.4
-  origversion: null
-  status: outdated
-  summary: Ruby bindings for weechat
-  maintainers:
-    - rsadowski@openbsd.org
-  categories:
-    - net
-- repo: openbsd
-  srcname: net/weechat
-  binname: weechat-tcl
-  visiblename: net/weechat
-  version: 4.10.4
-  origversion: null
-  status: outdated
-  summary: Tcl bindings for weechat
-  maintainers:
-    - rsadowski@openbsd.org
-  categories:
-    - net
-- repo: openindiana
-  subrepo: hipster
-  srcname: weechat
-  binname: network/chat/weechat
-  visiblename: weechat
-  version: 4.9.0
-  origversion: null
-  status: legacy
-  summary: WeeChat - portable, fast, light and extensible IRC client
-  categories:
-    - Applications/Internet
-- repo: openindiana
-  subrepo: hipster
-  srcname: weechat
-  binname: network/chat/weechat
-  visiblename: weechat
-  version: 4.9.2
-  origversion: null
-  status: legacy
-  summary: WeeChat - portable, fast, light and extensible IRC client
-  categories:
-    - Applications/Internet
 - repo: openindiana
   subrepo: hipster
   srcname: weechat
@@ -2209,11 +2307,11 @@
     - weechat-devel
   visiblename: weechat
   version: 4.10.5
-  origversion: 4.10.5-1
+  origversion: 4.10.5-2
   status: newest
   summary: Portable, fast, light and extensible IRC client
   maintainers:
-    - angrypenguinpoland@gmail.com
+    - bero@lindev.ch
   licenses:
     - GPLv3
   categories:
@@ -2257,9 +2355,9 @@
     - weechat-ruby
     - weechat-spell
   visiblename: weechat
-  version: 4.10.4
-  origversion: 4.10.4-1.5
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5-1.3
+  status: newest
   summary: Multi-protocol extensible Chat Client
   licenses:
     - GPL-3.0-or-later
@@ -2270,9 +2368,9 @@
   srcname: feeds/packages/net/weechat
   binname: weechat-full
   visiblename: weechat-full
-  version: 4.10.4
-  origversion: 4.10.4-r1
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5-r1
+  status: newest
   maintainers:
     - pepe.schlehofer@gmail.com
   categories:
@@ -2282,9 +2380,9 @@
   srcname: feeds/packages/net/weechat
   binname: weechat-minimal
   visiblename: weechat-minimal
-  version: 4.10.4
-  origversion: 4.10.4-r1
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5-r1
+  status: newest
   maintainers:
     - pepe.schlehofer@gmail.com
   categories:
@@ -2293,23 +2391,12 @@
   srcname: weechat-git
   binname: weechat-git
   visiblename: weechat-git
-  version: c643a0d6
-  origversion: c643a0d6-1
+  version: 9d31cf8c
+  origversion: 9d31cf8c-1
   status: rolling
   summary: Free chat client, fast and light, designed for many operating systems
-- repo: parabola
-  subrepo: extra
-  srcname: weechat
-  binname: weechat
-  visiblename: weechat
-  version: 4.10.3
-  origversion: 4.10.3-1
-  status: outdated
-  summary: Fast, light and extensible IRC client (curses UI)
-  licenses:
-    - GPL-3.0-only
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: weechat
   binnames:
     - weechat
@@ -2335,7 +2422,7 @@
   categories:
     - net
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: weechat
   binnames:
     - weechat
@@ -2473,9 +2560,9 @@
     - weechat-doc
     - weechat-dev
   visiblename: weechat
-  version: 4.10.0
-  origversion: 4.10.0-1
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5-1
+  status: newest
   maintainers:
     - kolter@debian.org
   categories:
@@ -2522,9 +2609,9 @@
 - repo: slackbuilds
   srcname: network/weechat
   visiblename: network/weechat
-  version: 4.10.4
+  version: 4.10.5
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - urchlay@slackware.uk
   categories:
@@ -2533,12 +2620,12 @@
   srcname: weechat
   binname: weechat
   visiblename: weechat
-  version: 4.10.4
+  version: 4.10.5
   origversion: null
-  status: outdated
+  status: newest
   summary: WeeChat is a fast, light and extensible chat client.
   maintainers:
-    - maddock.evan@vivaldi.net
+    - clint@eschberger.info
   licenses:
     - GPL-3.0-or-later
   categories:
@@ -2547,12 +2634,12 @@
   srcname: weechat
   binname: weechat-dbginfo
   visiblename: weechat-dbginfo
-  version: 4.10.4
+  version: 4.10.5
   origversion: null
-  status: outdated
+  status: newest
   summary: Debug symbols for weechat
   maintainers:
-    - maddock.evan@vivaldi.net
+    - clint@eschberger.info
   licenses:
     - GPL-3.0-or-later
   categories:
@@ -2561,12 +2648,12 @@
   srcname: weechat
   binname: weechat-devel
   visiblename: weechat-devel
-  version: 4.10.4
+  version: 4.10.5
   origversion: null
-  status: outdated
+  status: newest
   summary: Development files for weechat
   maintainers:
-    - maddock.evan@vivaldi.net
+    - clint@eschberger.info
   licenses:
     - GPL-3.0-or-later
   categories:
@@ -2575,9 +2662,9 @@
   srcname: bin/weechat/curses
   binname: bin/weechat/curses
   visiblename: bin/weechat/curses
-  version: 4.10.4
+  version: 4.10.5
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - anton@samokhvalov.xyz
   categories:
@@ -2586,9 +2673,9 @@
   srcname: bin/weechat/headless
   binname: bin/weechat/headless
   visiblename: bin/weechat/headless
-  version: 4.10.4
+  version: 4.10.5
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - anton@samokhvalov.xyz
   categories:
@@ -2625,19 +2712,6 @@
   summary: The extensible chat client
   maintainers:
     - starkos@disroot.org
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: weechat
-  binname: weechat-devel
-  visiblename: weechat-devel
-  version: 4.10.4
-  origversion: 4.10.4_1
-  status: outdated
-  summary: Fast, light and extensible IRC client - development package
-  maintainers:
-    - leah@vuxu.org
-  licenses:
-    - GPL-3.0-or-later
 - repo: termux
   srcname: weechat
   binname: weechat
@@ -2648,6 +2722,19 @@
   summary: Fast, light and extensible IRC chat client
   maintainers:
     - termux@github
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: weechat
+  binname: weechat-lua
+  visiblename: weechat-lua
+  version: 4.10.5
+  origversion: 4.10.5_1
+  status: newest
+  summary: Fast, light and extensible IRC client - lua plugin
+  maintainers:
+    - leah@vuxu.org
+  licenses:
+    - GPL-3.0-or-later
 - repo: ubuntu_25_04
   subrepo: plucky/universe
   srcname: weechat
@@ -2771,35 +2858,9 @@
     - weechat-doc
     - weechat-dev
   visiblename: weechat
-  version: 4.10.0
-  origversion: 4.10.0-1build1
-  status: outdated
-  maintainers:
-    - kolter@debian.org
-  categories:
-    - universe/net
-- repo: ubuntu_27_04_proposed
-  subrepo: tenacious-proposed/universe
-  srcname: weechat
-  binnames:
-    - weechat
-    - weechat-curses
-    - weechat-headless
-    - weechat-core
-    - weechat-plugins
-    - weechat-python
-    - weechat-perl
-    - weechat-ruby
-    - weechat-lua
-    - weechat-tcl
-    - weechat-guile
-    - weechat-php
-    - weechat-doc
-    - weechat-dev
-  visiblename: weechat
-  version: 4.10.0
-  origversion: 4.10.0-1build2
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5-1
+  status: newest
   maintainers:
     - kolter@debian.org
   categories:
@@ -2809,9 +2870,9 @@
   srcname: weechat
   binname: weechat
   visiblename: weechat
-  version: 4.10.4
-  origversion: 4.10.4_1
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5_1
+  status: newest
   summary: Fast, light and extensible IRC client
   maintainers:
     - leah@vuxu.org
@@ -2822,9 +2883,9 @@
   srcname: weechat
   binname: weechat-aspell
   visiblename: weechat-aspell
-  version: 4.10.4
-  origversion: 4.10.4_1
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5_1
+  status: newest
   summary: Fast, light and extensible IRC client - aspell/enchant plugin
   maintainers:
     - leah@vuxu.org
@@ -2833,12 +2894,12 @@
 - repo: void_x86_64
   subrepo: x86_64
   srcname: weechat
-  binname: weechat-lua
-  visiblename: weechat-lua
-  version: 4.10.4
-  origversion: 4.10.4_1
-  status: outdated
-  summary: Fast, light and extensible IRC client - lua plugin
+  binname: weechat-devel
+  visiblename: weechat-devel
+  version: 4.10.5
+  origversion: 4.10.5_1
+  status: newest
+  summary: Fast, light and extensible IRC client - development package
   maintainers:
     - leah@vuxu.org
   licenses:
@@ -2848,9 +2909,9 @@
   srcname: weechat
   binname: weechat-perl
   visiblename: weechat-perl
-  version: 4.10.4
-  origversion: 4.10.4_1
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5_1
+  status: newest
   summary: Fast, light and extensible IRC client - perl plugin
   maintainers:
     - leah@vuxu.org
@@ -2861,9 +2922,9 @@
   srcname: weechat
   binname: weechat-python
   visiblename: weechat-python
-  version: 4.10.4
-  origversion: 4.10.4_1
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5_1
+  status: newest
   summary: Fast, light and extensible IRC client - python plugin
   maintainers:
     - leah@vuxu.org
@@ -2874,9 +2935,9 @@
   srcname: weechat
   binname: weechat-ruby
   visiblename: weechat-ruby
-  version: 4.10.4
-  origversion: 4.10.4_1
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5_1
+  status: newest
   summary: Fast, light and extensible IRC client - ruby plugin
   maintainers:
     - leah@vuxu.org
@@ -2887,9 +2948,9 @@
   srcname: weechat
   binname: weechat-tcl
   visiblename: weechat-tcl
-  version: 4.10.4
-  origversion: 4.10.4_1
-  status: outdated
+  version: 4.10.5
+  origversion: 4.10.5_1
+  status: newest
   summary: Fast, light and extensible IRC client - tcl plugin
   maintainers:
     - leah@vuxu.org
@@ -2904,19 +2965,15 @@
   summary: IRC client
   licenses:
     - GNU General Public License, version 3.0
-- repo: adelie_current
-  subrepo: user
+- repo: pclinuxos
   srcname: weechat
-  binname: weechat-guile
-  visiblename: weechat-guile
-  version: 4.2.1
-  origversion: 4.2.1-r0
-  status: legacy
-  summary: WeeChat guile plugin
-  maintainers:
-    - sheila@vulpine.house
-  licenses:
-    - GPL-3.0+
+  visiblename: weechat
+  version: "1.6"
+  origversion: 1.6-7pclos2020
+  status: outdated
+  summary: Wee Enhanced Environment for Chat
+  categories:
+    - Networking/IRC
   vulnerable: true
 - repo: adelie_current
   subrepo: user
@@ -2969,6 +3026,20 @@
   origversion: 4.2.1-r0
   status: legacy
   summary: Fast, light, extensible ncurses-based chat client (documentation)
+  maintainers:
+    - sheila@vulpine.house
+  licenses:
+    - GPL-3.0+
+  vulnerable: true
+- repo: adelie_current
+  subrepo: user
+  srcname: weechat
+  binname: weechat-guile
+  visiblename: weechat-guile
+  version: 4.2.1
+  origversion: 4.2.1-r0
+  status: legacy
+  summary: WeeChat guile plugin
   maintainers:
     - sheila@vulpine.house
   licenses:
@@ -3057,132 +3128,6 @@
     - sheila@vulpine.house
   licenses:
     - GPL-3.0+
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: weechat
-  binname: weechat-perl
-  visiblename: weechat-perl
-  version: 3.7.1
-  origversion: 3.7.1-r0
-  status: outdated
-  summary: WeeChat perl plugin
-  maintainers:
-    - rnalrd@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: weechat
-  binname: weechat
-  visiblename: weechat
-  version: 3.7.1
-  origversion: 3.7.1-r0
-  status: outdated
-  summary: A fast, light, extensible ncurses-based chat client
-  maintainers:
-    - rnalrd@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: weechat
-  binname: weechat-python
-  visiblename: weechat-python
-  version: 3.7.1
-  origversion: 3.7.1-r0
-  status: outdated
-  summary: WeeChat python plugin
-  maintainers:
-    - rnalrd@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: weechat
-  binname: weechat-dev
-  visiblename: weechat-dev
-  version: 3.7.1
-  origversion: 3.7.1-r0
-  status: outdated
-  summary: A fast, light, extensible ncurses-based chat client (development files)
-  maintainers:
-    - rnalrd@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: weechat
-  binname: weechat-doc
-  visiblename: weechat-doc
-  version: 3.7.1
-  origversion: 3.7.1-r0
-  status: outdated
-  summary: A fast, light, extensible ncurses-based chat client (documentation)
-  maintainers:
-    - rnalrd@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: weechat
-  binname: weechat-ruby
-  visiblename: weechat-ruby
-  version: 3.7.1
-  origversion: 3.7.1-r0
-  status: outdated
-  summary: WeeChat ruby plugin
-  maintainers:
-    - rnalrd@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: weechat
-  binname: weechat-spell
-  visiblename: weechat-spell
-  version: 3.7.1
-  origversion: 3.7.1-r0
-  status: outdated
-  summary: WeeChat spell plugin
-  maintainers:
-    - rnalrd@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: weechat
-  binname: weechat-lua
-  visiblename: weechat-lua
-  version: 3.7.1
-  origversion: 3.7.1-r0
-  status: outdated
-  summary: WeeChat lua plugin
-  maintainers:
-    - rnalrd@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: community
-  srcname: weechat
-  binname: weechat-lang
-  visiblename: weechat-lang
-  version: 3.7.1
-  origversion: 3.7.1-r0
-  status: outdated
-  summary: Languages for package weechat
-  maintainers:
-    - rnalrd@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
   vulnerable: true
 - repo: alpine_3_18
   subrepo: community
@@ -3575,26 +3520,6 @@
   categories:
     - Networking/IRC
   vulnerable: true
-- repo: ubuntu_14_04
-  subrepo: trusty/universe
-  srcname: weechat
-  binnames:
-    - weechat
-    - weechat-curses
-    - weechat-core
-    - weechat-plugins
-    - weechat-doc
-    - weechat-dev
-    - weechat-dbg
-  visiblename: weechat
-  version: 0.4.2
-  origversion: 0.4.2-3
-  status: outdated
-  maintainers:
-    - kolter@debian.org
-  categories:
-    - universe/net
-  vulnerable: true
 - repo: altsisyphus
   srcname: weechat
   binnames:
@@ -3754,24 +3679,6 @@
   categories:
     - Applications/Communications
   vulnerable: true
-- repo: fedora_39
-  subrepo: release
-  srcname: weechat
-  binnames:
-    - weechat
-    - weechat-devel
-    - weechat-debuginfo
-    - weechat-debugsource
-  visiblename: weechat
-  version: 4.0.5
-  origversion: 4.0.5-1.fc39
-  status: legacy
-  summary: Portable, fast, light and extensible IRC client
-  licenses:
-    - GPLv3
-  categories:
-    - Applications/Communications
-  vulnerable: true
 - repo: fedora_40
   subrepo: release
   srcname: weechat
@@ -3838,6 +3745,33 @@
   categories:
     - Productivity/Networking/IRC
   vulnerable: true
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: weechat
+  binnames:
+    - weechat
+    - weechat-curses
+    - weechat-headless
+    - weechat-core
+    - weechat-plugins
+    - weechat-python
+    - weechat-perl
+    - weechat-ruby
+    - weechat-lua
+    - weechat-tcl
+    - weechat-guile
+    - weechat-php
+    - weechat-doc
+    - weechat-dev
+  visiblename: weechat
+  version: "3.8"
+  origversion: 3.8-1
+  status: outdated
+  maintainers:
+    - kolter@debian.org
+  categories:
+    - net
+  vulnerable: true
 - repo: pardus_21
   subrepo: main
   srcname: weechat
@@ -3865,16 +3799,6 @@
   categories:
     - net
   vulnerable: true
-- repo: pclinuxos
-  srcname: weechat
-  visiblename: weechat
-  version: "1.6"
-  origversion: 1.6-7pclos2020
-  status: outdated
-  summary: Wee Enhanced Environment for Chat
-  categories:
-    - Networking/IRC
-  vulnerable: true
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: weechat
@@ -3896,33 +3820,6 @@
   visiblename: weechat
   version: "3.0"
   origversion: 3.0-1+deb11u1
-  status: outdated
-  maintainers:
-    - kolter@debian.org
-  categories:
-    - net
-  vulnerable: true
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: weechat
-  binnames:
-    - weechat
-    - weechat-curses
-    - weechat-headless
-    - weechat-core
-    - weechat-plugins
-    - weechat-python
-    - weechat-perl
-    - weechat-ruby
-    - weechat-lua
-    - weechat-tcl
-    - weechat-guile
-    - weechat-php
-    - weechat-doc
-    - weechat-dev
-  visiblename: weechat
-  version: "3.8"
-  origversion: 3.8-1
   status: outdated
   maintainers:
     - kolter@debian.org
@@ -3957,6 +3854,96 @@
   categories:
     - Networking/IRC
   vulnerable: true
+- repo: slitaz_i486
+  srcname: weechat
+  binname: weechat
+  visiblename: weechat
+  version: "2.6"
+  origversion: null
+  status: outdated
+  summary: A fast, light and extensible chat client.
+  maintainers:
+    - rocky@slitaz.org
+  licenses:
+    - GPL3
+  categories:
+    - network
+  vulnerable: true
+- repo: slitaz_i486
+  srcname: weechat
+  binname: weechat-dev
+  visiblename: weechat-dev
+  version: "2.6"
+  origversion: null
+  status: outdated
+  summary: A fast, light and extensible chat client. (development files)
+  maintainers:
+    - rocky@slitaz.org
+  licenses:
+    - GPL3
+  categories:
+    - development
+  vulnerable: true
+- repo: slitaz_i486
+  srcname: weechat
+  binname: weechat-lang
+  visiblename: weechat-lang
+  version: "2.6"
+  origversion: null
+  status: outdated
+  summary: A fast, light and extensible chat client.
+  maintainers:
+    - rocky@slitaz.org
+  licenses:
+    - GPL3
+  categories:
+    - network
+  vulnerable: true
+- repo: slitaz_x86_64
+  srcname: weechat
+  binname: weechat
+  visiblename: weechat
+  version: "2.6"
+  origversion: null
+  status: outdated
+  summary: A fast, light and extensible chat client.
+  maintainers:
+    - rocky@slitaz.org
+  licenses:
+    - GPL3
+  categories:
+    - network
+  vulnerable: true
+- repo: slitaz_x86_64
+  srcname: weechat
+  binname: weechat-dev
+  visiblename: weechat-dev
+  version: "2.6"
+  origversion: null
+  status: outdated
+  summary: A fast, light and extensible chat client. (development files)
+  maintainers:
+    - rocky@slitaz.org
+  licenses:
+    - GPL3
+  categories:
+    - development
+  vulnerable: true
+- repo: slitaz_x86_64
+  srcname: weechat
+  binname: weechat-lang
+  visiblename: weechat-lang
+  version: "2.6"
+  origversion: null
+  status: outdated
+  summary: A fast, light and extensible chat client.
+  maintainers:
+    - rocky@slitaz.org
+  licenses:
+    - GPL3
+  categories:
+    - network
+  vulnerable: true
 - repo: spack
   srcname: weechat
   visiblename: weechat
@@ -3967,6 +3954,26 @@
     - fallback-mnt-spack@repology
   licenses:
     - GPL-3.0-or-later
+  vulnerable: true
+- repo: ubuntu_14_04
+  subrepo: trusty/universe
+  srcname: weechat
+  binnames:
+    - weechat
+    - weechat-curses
+    - weechat-core
+    - weechat-plugins
+    - weechat-doc
+    - weechat-dev
+    - weechat-dbg
+  visiblename: weechat
+  version: 0.4.2
+  origversion: 0.4.2-3
+  status: outdated
+  maintainers:
+    - kolter@debian.org
+  categories:
+    - universe/net
   vulnerable: true
 - repo: ubuntu_14_04
   subrepo: trusty-updates/universe
