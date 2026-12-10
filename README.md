@@ -19,7 +19,7 @@ Total: **518,871** lines of code across **891** files in the top 5 languages.
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 239,485 | 37,007 | 40,875 | 282 |
-| AsciiDoc | 153,720 | 4,146 | 49,099 | 112 |
+| AsciiDoc | 153,720 | 4,145 | 49,099 | 112 |
 | Cpp | 100,548 | 21,483 | 20,669 | 200 |
 | CHeader | 15,539 | 3,176 | 2,875 | 291 |
 | Python | 3,908 | 171 | 438 | 6 |
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 93 · **Merged PRs**: 403 · **Open PRs**: 30 · **Closed issues**: 1286 · **Open issues**: 344 · **Commits**: 14942
+- **Releases**: 93 · **Merged PRs**: 403 · **Open PRs**: 30 · **Closed issues**: 1286 · **Open issues**: 344 · **Commits**: 14943
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 2 | 0 | 1 | 2 | 3 | 297 |
-| last60d | 2026-10-10 | 4 | 1 | 2 | 4 | 4 | 641 |
-| 90d | 2026-09-10 | 4 | 1 | 2 | 6 | 5 | 860 |
-| last180d | 2026-06-12 | 9 | 5 | 2 | 10 | 9 | 1131 |
-| 360d | 2025-12-14 | 13 | 16 | 3 | 17 | 18 | 1344 |
-| last720d | 2024-12-19 | 24 | 29 | 3 | 46 | 29 | 1735 |
+| 30d | 2026-11-10 | 1 | 0 | 1 | 2 | 3 | 298 |
+| last60d | 2026-10-11 | 4 | 1 | 2 | 4 | 4 | 642 |
+| 90d | 2026-09-11 | 4 | 1 | 2 | 6 | 5 | 861 |
+| last180d | 2026-06-13 | 9 | 5 | 2 | 10 | 8 | 1132 |
+| 360d | 2025-12-15 | 13 | 16 | 3 | 17 | 18 | 1345 |
+| last720d | 2024-12-20 | 24 | 29 | 3 | 46 | 29 | 1736 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for weechat lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:12:50Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:00:15Z._
