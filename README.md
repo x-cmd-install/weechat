@@ -14,13 +14,13 @@ x install weechat
 
 ## Code insight
 
-Total: **527,394** lines of code across **897** files in the top 5 languages.
+Total: **531,568** lines of code across **905** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 239,934 | 37,159 | 40,931 | 282 |
-| AsciiDoc | 153,744 | 4,154 | 49,099 | 112 |
-| Cpp | 108,590 | 22,639 | 22,023 | 206 |
+| C | 239,970 | 37,163 | 40,934 | 282 |
+| AsciiDoc | 153,776 | 4,170 | 49,099 | 112 |
+| Cpp | 112,684 | 23,408 | 22,764 | 214 |
 | CHeader | 15,541 | 3,178 | 2,875 | 291 |
 | Python | 3,908 | 171 | 438 | 6 |
 
@@ -47,41 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,425 · **Forks**: 370 · **Open issues**: 1,630 · **Contributors**: 176
+- **Stars**: 3,426 · **Forks**: 370 · **Open issues**: 1,631 · **Contributors**: 176
 
 ## Totals (cumulative)
 
-- **Releases**: 94 · **Merged PRs**: 403 · **Open PRs**: 30 · **Closed issues**: 1287 · **Open issues**: 343 · **Commits**: 15014
+- **Releases**: 94 · **Merged PRs**: 403 · **Open PRs**: 30 · **Closed issues**: 1287 · **Open issues**: 344 · **Commits**: 15041
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 2 | 0 | 1 | 0 | 3 | 303 |
-| last60d | 2026-10-14 | 5 | 1 | 2 | 4 | 4 | 624 |
-| 90d | 2026-09-14 | 5 | 1 | 2 | 6 | 5 | 888 |
-| last180d | 2026-06-16 | 10 | 5 | 2 | 10 | 8 | 1177 |
-| 360d | 2025-12-18 | 14 | 16 | 3 | 17 | 18 | 1411 |
-| last720d | 2024-12-23 | 25 | 29 | 3 | 46 | 29 | 1779 |
-
-## Distribution status
-
-Reported by **274** distros on [repology.org](https://repology.org/project/weechat). **15** are ✅ on the latest upstream release, **220** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `4.10.5` | ⚠️ outdated |
-| Debian 14 | `4.10.5` | ⚠️ outdated |
-| Debian 13 | `4.6.3` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `4.8.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `4.1.1` | ⚠️ outdated |
-| Arch | `4.10.5` | ⚠️ outdated |
-| Homebrew | `4.10.6` | ✅ latest |
-| Fedora rawhide | `4.10.5` | ⚠️ outdated |
-| Nix unstable | `4.10.5` | ⚠️ outdated |
-| Void | `4.10.5` | ⚠️ outdated |
-| Alpine edge | `4.10.5` | ⚠️ outdated |
-| openSUSE Tumbleweed | `4.10.5` | ⚠️ outdated |
+| 30d | 2026-11-14 | 2 | 0 | 1 | 0 | 4 | 330 |
+| last60d | 2026-10-15 | 5 | 1 | 2 | 4 | 5 | 651 |
+| 90d | 2026-09-15 | 5 | 1 | 2 | 6 | 6 | 915 |
+| last180d | 2026-06-17 | 10 | 5 | 2 | 10 | 9 | 1204 |
+| 360d | 2025-12-19 | 14 | 16 | 3 | 17 | 19 | 1438 |
+| last720d | 2024-12-24 | 24 | 29 | 3 | 46 | 30 | 1803 |
 
 ## Improve this data
 
@@ -92,4 +73,4 @@ Install metadata for weechat lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T15:18:51Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T16:30:03Z._
