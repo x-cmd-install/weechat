@@ -14,14 +14,14 @@ x install weechat
 
 ## Code insight
 
-Total: **543,361** lines of code across **905** files in the top 5 languages.
+Total: **548,123** lines of code across **905** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 242,215 | 38,317 | 41,218 | 282 |
+| C | 243,224 | 38,925 | 41,392 | 282 |
 | AsciiDoc | 154,118 | 4,241 | 49,176 | 112 |
-| Cpp | 121,815 | 25,206 | 24,074 | 214 |
-| CHeader | 15,612 | 3,196 | 2,885 | 291 |
+| Cpp | 125,559 | 25,977 | 24,672 | 214 |
+| CHeader | 15,621 | 3,196 | 2,885 | 291 |
 | Python | 3,908 | 171 | 438 | 6 |
 
 ## OpenSSF Scorecard
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.10.6` (2026-12-13)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-25
 
 ## Popularity
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 94 · **Merged PRs**: 403 · **Open PRs**: 31 · **Closed issues**: 1289 · **Open issues**: 342 · **Commits**: 15154
+- **Releases**: 94 · **Merged PRs**: 403 · **Open PRs**: 31 · **Closed issues**: 1289 · **Open issues**: 342 · **Commits**: 15188
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 2 | 0 | 2 | 1 | 2 | 389 |
-| last60d | 2026-10-26 | 5 | 1 | 3 | 3 | 3 | 762 |
-| 90d | 2026-09-26 | 5 | 1 | 3 | 6 | 4 | 1012 |
-| last180d | 2026-06-28 | 10 | 4 | 3 | 10 | 8 | 1307 |
-| 360d | 2025-12-30 | 14 | 16 | 4 | 18 | 18 | 1551 |
-| last720d | 2025-01-04 | 24 | 27 | 4 | 47 | 29 | 1916 |
+| 30d | 2026-11-26 | 2 | 0 | 2 | 1 | 2 | 423 |
+| last60d | 2026-10-27 | 5 | 1 | 3 | 3 | 3 | 796 |
+| 90d | 2026-09-27 | 5 | 1 | 3 | 6 | 4 | 1046 |
+| last180d | 2026-06-29 | 10 | 4 | 3 | 10 | 8 | 1341 |
+| 360d | 2025-12-31 | 14 | 16 | 4 | 18 | 18 | 1585 |
+| last720d | 2025-01-05 | 24 | 27 | 4 | 46 | 29 | 1948 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for weechat lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:28:54Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T07:02:56Z._
