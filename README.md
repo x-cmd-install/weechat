@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 2 | 0 | 2 | 1 | 2 | 423 |
-| last60d | 2026-10-27 | 5 | 1 | 3 | 3 | 3 | 796 |
-| 90d | 2026-09-27 | 5 | 1 | 3 | 6 | 4 | 1046 |
-| last180d | 2026-06-29 | 10 | 4 | 3 | 10 | 8 | 1341 |
-| 360d | 2025-12-31 | 14 | 16 | 4 | 18 | 18 | 1585 |
-| last720d | 2025-01-05 | 24 | 27 | 4 | 46 | 29 | 1948 |
+| 30d | 2026-11-27 | 1 | 0 | 2 | 1 | 2 | 357 |
+| last60d | 2026-10-28 | 5 | 1 | 3 | 3 | 3 | 764 |
+| 90d | 2026-09-28 | 5 | 1 | 3 | 6 | 4 | 992 |
+| last180d | 2026-06-30 | 10 | 4 | 3 | 10 | 7 | 1295 |
+| 360d | 2026-01-01 | 14 | 16 | 4 | 18 | 18 | 1585 |
+| last720d | 2025-01-06 | 24 | 27 | 4 | 46 | 29 | 1939 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for weechat lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T07:02:56Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:47:51Z._
