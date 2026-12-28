@@ -14,12 +14,12 @@ x install weechat
 
 ## Code insight
 
-Total: **548,123** lines of code across **905** files in the top 5 languages.
+Total: **548,128** lines of code across **905** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 243,224 | 38,925 | 41,392 | 282 |
-| AsciiDoc | 154,118 | 4,241 | 49,176 | 112 |
+| AsciiDoc | 154,123 | 4,237 | 49,175 | 112 |
 | Cpp | 125,559 | 25,977 | 24,672 | 214 |
 | CHeader | 15,621 | 3,196 | 2,885 | 291 |
 | Python | 3,908 | 171 | 438 | 6 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.10.6` (2026-12-13)
-- **Last commit**: 2026-12-25
+- **Last commit**: 2026-12-27
 
 ## Popularity
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 94 · **Merged PRs**: 403 · **Open PRs**: 31 · **Closed issues**: 1289 · **Open issues**: 342 · **Commits**: 15188
+- **Releases**: 94 · **Merged PRs**: 403 · **Open PRs**: 31 · **Closed issues**: 1289 · **Open issues**: 342 · **Commits**: 15189
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 0 | 2 | 1 | 2 | 357 |
-| last60d | 2026-10-28 | 5 | 1 | 3 | 3 | 3 | 764 |
-| 90d | 2026-09-28 | 5 | 1 | 3 | 6 | 4 | 992 |
-| last180d | 2026-06-30 | 10 | 4 | 3 | 10 | 7 | 1295 |
-| 360d | 2026-01-01 | 14 | 16 | 4 | 18 | 18 | 1585 |
-| last720d | 2025-01-06 | 24 | 27 | 4 | 46 | 29 | 1939 |
+| 30d | 2026-11-28 | 1 | 0 | 2 | 1 | 2 | 358 |
+| last60d | 2026-10-29 | 5 | 1 | 3 | 3 | 3 | 765 |
+| 90d | 2026-09-29 | 5 | 1 | 3 | 6 | 4 | 993 |
+| last180d | 2026-07-01 | 10 | 4 | 3 | 10 | 7 | 1296 |
+| 360d | 2026-01-02 | 14 | 16 | 4 | 18 | 18 | 1586 |
+| last720d | 2025-01-07 | 24 | 27 | 4 | 46 | 29 | 1938 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for weechat lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:47:51Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:48:38Z._
