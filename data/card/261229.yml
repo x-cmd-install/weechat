@@ -1,0 +1,180 @@
+about:
+  description: "The extensible chat client."
+  license: GPL-3.0
+  homepage: https://weechat.org
+  head: e068811
+  archived: false
+  latestVersion: "v4.10.6"
+  latestRelease: "v4.10.6"
+  latestPrerelease: ""
+  collectedAt: 2026-12-29T07:46:36Z
+timeline:
+  created: 2014-03-03
+  lastCommit: 2026-12-27
+  lastVersion: 2026-12-13
+  lastRelease: 2026-12-13
+  lastPrerelease: 
+popularity:
+  star: 3434
+  watcher: 75
+  fork: 372
+  release: 94
+  contributor: 176
+  pullRequest: 742
+  issue: 1631
+language:
+  C: 11247636
+  C++: 6290449
+  Python: 264569
+  CMake: 84096
+  Shell: 28256
+  PHP: 16313
+totalBytes: 17931319
+recent:
+  last30d:
+    since: 2026-11-29
+    release: 1
+    mergedPR: 0
+    openPR: 2
+    closedIssue: 1
+    openIssue: 2
+    commit: 358
+  last60d:
+    since: 2026-10-30
+    release: 5
+    mergedPR: 1
+    openPR: 3
+    closedIssue: 3
+    openIssue: 3
+    commit: 765
+  last90d:
+    since: 2026-09-30
+    release: 5
+    mergedPR: 1
+    openPR: 3
+    closedIssue: 6
+    openIssue: 4
+    commit: 993
+  last180d:
+    since: 2026-07-02
+    release: 10
+    mergedPR: 4
+    openPR: 3
+    closedIssue: 10
+    openIssue: 7
+    commit: 1296
+  last360d:
+    since: 2026-01-03
+    release: 14
+    mergedPR: 16
+    openPR: 4
+    closedIssue: 18
+    openIssue: 18
+    commit: 1586
+  last720d:
+    since: 2025-01-08
+    release: 24
+    mergedPR: 27
+    openPR: 4
+    closedIssue: 46
+    openIssue: 29
+    commit: 1930
+total:
+  release: 94
+  mergedPR: 403
+  openPR: 31
+  closedIssue: 1289
+  openIssue: 342
+  commit: 15189
+---
+path: /home/runner/.x-repo/github.com/weechat/weechat
+collectedAt: 2026-12-29T07:47:42Z
+loc:
+  C:
+    code: 243224
+    comments: 38925
+    blanks: 41392
+    files: 282
+  AsciiDoc:
+    code: 154123
+    comments: 4237
+    blanks: 49175
+    files: 112
+  Cpp:
+    code: 125559
+    comments: 25977
+    blanks: 24672
+    files: 214
+  CHeader:
+    code: 15621
+    comments: 3196
+    blanks: 2885
+    files: 291
+  Python:
+    code: 3908
+    comments: 171
+    blanks: 438
+    files: 6
+  CMake:
+    code: 2218
+    comments: 461
+    blanks: 367
+    files: 49
+  Yaml:
+    code: 1903
+    comments: 54
+    blanks: 29
+    files: 2
+  Sh:
+    code: 515
+    comments: 263
+    blanks: 125
+    files: 11
+  Autoconf:
+    code: 315
+    comments: 83
+    blanks: 65
+    files: 4
+  Css:
+    code: 269
+    comments: 35
+    blanks: 64
+    files: 1
+  Php:
+    code: 229
+    comments: 12
+    blanks: 5
+    files: 1
+  Svg:
+    code: 170
+    comments: 0
+    blanks: 0
+    files: 1
+  Toml:
+    code: 72
+    comments: 13
+    blanks: 17
+    files: 4
+  Bitbake:
+    code: 2
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 7911
+    blanks: 2155
+    files: 9
+  Text:
+    code: 0
+    comments: 233
+    blanks: 193
+    files: 3
+total:
+  code: 548219
+  comments: 81584
+  blanks: 121587
+  files: 991
+---
+
+---
