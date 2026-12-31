@@ -14,25 +14,15 @@ x install weechat
 
 ## Code insight
 
-Total: **549,148** lines of code across **905** files in the top 5 languages.
+Total: **550,231** lines of code across **905** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 243,351 | 39,016 | 41,426 | 282 |
-| AsciiDoc | 154,123 | 4,237 | 49,175 | 112 |
-| Cpp | 126,449 | 26,129 | 24,799 | 214 |
-| CHeader | 15,624 | 3,196 | 2,886 | 291 |
+| C | 243,583 | 39,169 | 41,475 | 282 |
+| AsciiDoc | 154,157 | 4,245 | 49,179 | 112 |
+| Cpp | 127,266 | 26,282 | 24,952 | 214 |
+| CHeader | 15,624 | 3,198 | 2,887 | 291 |
 | Python | 3,908 | 171 | 438 | 6 |
-
-## OpenSSF Scorecard
-
-Overall score: **6.5 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
-- **Token-Permissions** (-1/10) — No tokens found
-- **Dangerous-Workflow** (-1/10) — no workflows found
 
 ## Source
 
@@ -43,26 +33,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.10.6` (2026-12-13)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-30
 
 ## Popularity
 
-- **Stars**: 3,435 · **Forks**: 372 · **Open issues**: 1,631 · **Contributors**: 176
+- **Stars**: 3,435 · **Forks**: 372 · **Open issues**: 1,632 · **Contributors**: 176
 
 ## Totals (cumulative)
 
-- **Releases**: 94 · **Merged PRs**: 403 · **Open PRs**: 33 · **Closed issues**: 1289 · **Open issues**: 342 · **Commits**: 15210
+- **Releases**: 94 · **Merged PRs**: 403 · **Open PRs**: 31 · **Closed issues**: 1289 · **Open issues**: 343 · **Commits**: 15236
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 0 | 4 | 1 | 2 | 379 |
-| last60d | 2026-10-31 | 5 | 1 | 5 | 3 | 3 | 786 |
-| 90d | 2026-10-01 | 5 | 1 | 5 | 6 | 4 | 1014 |
-| last180d | 2026-07-03 | 10 | 4 | 5 | 10 | 7 | 1317 |
-| 360d | 2026-01-04 | 14 | 16 | 6 | 17 | 18 | 1607 |
-| last720d | 2025-01-09 | 24 | 27 | 6 | 46 | 29 | 1950 |
+| 30d | 2026-12-01 | 1 | 0 | 2 | 1 | 2 | 405 |
+| last60d | 2026-11-01 | 4 | 1 | 3 | 3 | 4 | 812 |
+| 90d | 2026-10-02 | 5 | 1 | 3 | 6 | 5 | 1040 |
+| last180d | 2026-07-04 | 10 | 4 | 3 | 10 | 8 | 1343 |
+| 360d | 2026-01-05 | 14 | 16 | 4 | 16 | 19 | 1633 |
+| last720d | 2025-01-10 | 24 | 27 | 4 | 45 | 30 | 1976 |
 
 ## Improve this data
 
@@ -73,4 +63,4 @@ Install metadata for weechat lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:27:11Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:41:46Z._
