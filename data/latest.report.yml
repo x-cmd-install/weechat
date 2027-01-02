@@ -7,7 +7,7 @@ about:
   latestVersion: "v4.10.7"
   latestRelease: "v4.10.7"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T08:04:01Z
+  collectedAt: 2027-01-02T07:32:47Z
 timeline:
   created: 2014-03-03
   lastCommit: 2026-12-31
@@ -32,7 +32,7 @@ language:
 totalBytes: 18052988
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 2
     mergedPR: 0
     openPR: 4
@@ -40,7 +40,7 @@ recent:
     openIssue: 0
     commit: 414
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 5
     mergedPR: 1
     openPR: 5
@@ -48,31 +48,31 @@ recent:
     openIssue: 3
     commit: 821
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 6
     mergedPR: 1
     openPR: 5
-    closedIssue: 7
+    closedIssue: 6
     openIssue: 4
     commit: 1049
   last180d:
-    since: 2026-07-05
-    release: 11
+    since: 2026-07-06
+    release: 10
     mergedPR: 4
     openPR: 5
     closedIssue: 11
     openIssue: 7
     commit: 1352
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 15
     mergedPR: 16
     openPR: 6
     closedIssue: 17
-    openIssue: 17
+    openIssue: 16
     commit: 1642
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 25
     mergedPR: 27
     openPR: 6
@@ -88,7 +88,7 @@ total:
   commit: 15245
 ---
 path: /home/runner/.x-repo/github.com/weechat/weechat
-collectedAt: 2027-01-01T08:05:08Z
+collectedAt: 2027-01-02T07:33:50Z
 loc:
   C:
     code: 243664
